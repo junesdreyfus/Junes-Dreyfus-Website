@@ -234,6 +234,15 @@ div.gesture {
 
   }
 
+  .quote p{
+   font-family: "Times New Roman", Times, serif;
+   color: #FFFFFF;
+   min-width: 300px;
+   max-width: 30%;
+   margin-left : 25%;
+   text-align: center;
+  }
+
    #journal{
   background-color: #3b3934;
   width: 30%;
@@ -306,12 +315,12 @@ a:link,
 a:visited,
 a:active {
    cursor: cell;
-   color: rgb(233, 235, 213);
+   color: rgb(225, 188, 148);
    text-decoration: none;
 }
 
 a:hover {
-   color: rgb(232, 198, 130);
+   color: rgb(255, 235, 155);
      transition: color 0.5s ease-in-out;
 }
 
@@ -391,6 +400,18 @@ a:hover {
   font-family: 'Times New Roman',
     Times, serif;
   color:rgb(109, 184, 149)
+}
+
+.river  a:link,
+        a:visited,
+        a:active {
+   cursor: cell;
+   text-decoration: none;
+    color: rgb(243, 236, 229);
+}
+
+.river  a:hover{
+    color: rgb(206, 160, 114);
 }
 
 body .sublovestreams{
