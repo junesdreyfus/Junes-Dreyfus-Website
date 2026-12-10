@@ -4,6 +4,9 @@ let journalcontent =`
     
     <button onclick="togglejournal()";> X </button
               ">
+      <p>pssss, I finally fixed my first ever game from 2023. Give it a spin here:<br>
+      <iframe frameborder="0" src="https://itch.io/embed/3222381?fg_color=b8c7a1&amp;link_color=ffffff" width="552" height="167"><a href="https://futurejunes.itch.io/ratapignatahikingsim">Ratapignata by futurejunes</a></iframe>
+      <br>
       <p>Hi𓄃 𓄃𓄃𓄃<br><br>
       <video controls width="90%"><source src="../../assets/journal/beautifulview.mp4" type="video/mp4"></video><br>
       12/11/2026<br><br>

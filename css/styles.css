@@ -315,7 +315,7 @@ a:link,
 a:visited,
 a:active {
    cursor: cell;
-   color: rgb(225, 188, 148);
+   color: rgb(220, 164, 103);
    text-decoration: none;
 }
 
@@ -429,6 +429,8 @@ body .sublovestreams{
   background-color: rgb(128, 130, 100);
   position: relative;
 }
+
+
 
 @media (max-width: 600px) {
   
